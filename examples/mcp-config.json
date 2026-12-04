@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onwardic": {
+      "transport": "streamable-http",
+      "url": "https://onwardic.com/api/mcp"
+    }
+  }
+}
